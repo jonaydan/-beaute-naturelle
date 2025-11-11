@@ -1,0 +1,28 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.temp
+*~
+
+# Node modules (si ajouté plus tard)
+node_modules/
+package-lock.json
+
+# Fichiers de build (si ajouté plus tard)
+dist/
+build/
+
+# Environnement
+.env
+.env.local
