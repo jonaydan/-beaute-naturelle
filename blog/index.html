@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Blog Beauté Naturelle - Conseils et Astuces Cosmétiques Bio</title>
+    <meta name="description" content="Découvrez nos articles sur la beauté naturelle, les soins bio, et nos conseils d'experts en cosmétiques naturels pour une peau éclatante.">
+    <meta name="keywords" content="blog beauté naturelle, conseils beauté bio, astuces cosmétiques naturels, routine beauté">
+    <link rel="canonical" href="https://beaute-naturelle.com/blog/">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Blog Beauté Naturelle - Conseils Beauté Bio">
+    <meta property="og:description" content="Articles et conseils d'experts sur la beauté naturelle">
+    <meta property="og:image" content="https://beaute-naturelle.com/images/blog/blog-hero.jpg">
+    <meta property="og:url" content="https://beaute-naturelle.com/blog/">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Schema.org Blog -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Blog Beauté Naturelle",
+      "description": "Blog dédié à la beauté naturelle et aux cosmétiques bio",
+      "url": "https://beaute-naturelle.com/blog/",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Beauté Naturelle"
+      }
+    }
+    </script>
+    
+    <style>
+        .blog-hero {
+            background: linear-gradient(135deg, #d4a574 0%, #8b6f47 100%);
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+        }
+        .blog-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .blog-hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .blog-filters {
+            padding: 30px 20px;
+            background: #f8f8f8;
+            text-align: center;
+        }
+        .blog-filters button {
+            margin: 5px;
+            padding: 10px 20px;
+            border: 2px solid #d4a574;
+            background: white;
+            color: #333;
+            cursor: pointer;
+            border-radius: 25px;
+            transition: all 0.3s;
+        }
+        .blog-filters button:hover,
+        .blog-filters button.active {
+            background: #d4a574;
+            color: white;
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .blog-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+        }
+        .blog-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .blog-card-content {
+            padding: 25px;
+        }
+        .blog-card-meta {
+            display: flex;
+            gap: 15px;
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        .blog-card h2 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            color: #333;
+        }
+        .blog-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .blog-card .read-more {
+            color: #d4a574;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: gap 0.3s;
+        }
+        .blog-card .read-more:hover {
+            gap: 12px;
+        }
+        .blog-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        .blog-tag {
+            padding: 5px 12px;
+            background: #f0f0f0;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            color: #666;
+        }
+        .newsletter-section {
+            background: linear-gradient(135deg, #8b6f47 0%, #d4a574 100%);
+            padding: 60px 20px;
+            text-align: center;
+            color: white;
+        }
+        .newsletter-section h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+        .newsletter-form {
+            max-width: 500px;
+            margin: 30px auto 0;
+            display: flex;
+            gap: 10px;
+        }
+        .newsletter-form input {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        .newsletter-form button {
+            padding: 15px 30px;
+            background: white;
+            color: #8b6f47;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .newsletter-form button:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <a href="../index.html">Beauté Naturelle</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="../produits.html">Produits</a></li>
+                    <li><a href="index.html" class="active">Blog</a></li>
+                    <li><a href="../contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="blog-hero">
+        <div class="container">
+            <h1>Blog Beauté Naturelle</h1>
+            <p>Conseils d'experts, astuces beauté et actualités sur les cosmétiques bio et naturels</p>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="blog-filters">
+        <button class="filter-btn active" data-category="all">Tous les articles</button>
+        <button class="filter-btn" data-category="routine">Routines Beauté</button>
+        <button class="filter-btn" data-category="ingredients">Ingrédients Naturels</button>
+        <button class="filter-btn" data-category="diy">DIY & Recettes</button>
+        <button class="filter-btn" data-category="anti-age">Anti-Âge</button>
+        <button class="filter-btn" data-category="conseils">Conseils</button>
+    </section>
+
+    <!-- Articles Grid -->
+    <section class="blog-grid" id="articles-grid">
+        <!-- Article 1 - Featured -->
+        <article class="blog-card" data-category="routine">
+            <a href="articles/routine-beaute-naturelle.html">
+                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400&h=300&fit=crop" 
+                     alt="Routine beauté naturelle" loading="lazy">
+            </a>
+            <div class="blog-card-content">
+                <div class="blog-card-meta">
+                    <span><i class="far fa-calendar"></i> 12 novembre 2025</span>
+                    <span><i class="far fa-clock"></i> 5 min</span>
+                </div>
+                <h2><a href="articles/routine-beaute-naturelle.html">10 Astuces pour une Routine Beauté Naturelle</a></h2>
+                <p>Découvrez nos 10 meilleures astuces pour créer une routine beauté 100% naturelle et efficace. Conseils d'experts en cosmétiques bio.</p>
+                <a href="articles/routine-beaute-naturelle.html" class="read-more">
+                    Lire la suite <i class="fas fa-arrow-right"></i>
+                </a>
+                <div class="blog-tags">
+                    <span class="blog-tag">#beauté-naturelle</span>
+                    <span class="blog-tag">#routine-beauté</span>
+                    <span class="blog-tag">#soins-bio</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="blog-card" data-category="ingredients">
+            <img src="https://images.unsplash.com/photo-1571875257727-256c39da42af?w=400&h=300&fit=crop" 
+                 alt="Ingrédients naturels" loading="lazy">
+            <div class="blog-card-content">
+                <div class="blog-card-meta">
+                    <span><i class="far fa-calendar"></i> 10 novembre 2025</span>
+                    <span><i class="far fa-clock"></i> 4 min</span>
+                </div>
+                <h2>Les 5 Meilleurs Ingrédients Naturels pour le Visage</h2>
+                <p>Aloe vera, huile d'argan, acide hyaluronique naturel... Découvrez les actifs naturels les plus efficaces pour une peau éclatante.</p>
+                <a href="#" class="read-more">
+                    Lire la suite <i class="fas fa-arrow-right"></i>
+                </a>
+                <div class="blog-tags">
+                    <span class="blog-tag">#ingrédients</span>
+                    <span class="blog-tag">#actifs-naturels</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="blog-card" data-category="anti-age">
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=300&fit=crop" 
+                 alt="Anti-âge naturel" loading="lazy">
+            <div class="blog-card-content">
+                <div class="blog-card-meta">
+                    <span><i class="far fa-calendar"></i> 8 novembre 2025</span>
+                    <span><i class="far fa-clock"></i> 6 min</span>
+                </div>
+                <h2>Routine Anti-Âge Naturelle après 30 ans</h2>
+                <p>Comment prévenir et atténuer les signes de l'âge avec des produits 100% naturels ? Guide complet pour chaque tranche d'âge.</p>
+                <a href="#" class="read-more">
+                    Lire la suite <i class="fas fa-arrow-right"></i>
+                </a>
+                <div class="blog-tags">
+                    <span class="blog-tag">#anti-âge</span>
+                    <span class="blog-tag">#prévention</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Article 4 -->
+        <article class="blog-card" data-category="diy">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&h=300&fit=crop" 
+                 alt="DIY cosmétiques" loading="lazy">
+            <div class="blog-card-content">
+                <div class="blog-card-meta">
+                    <span><i class="far fa-calendar"></i> 5 novembre 2025</span>
+                    <span><i class="far fa-clock"></i> 7 min</span>
+                </div>
+                <h2>DIY : 3 Recettes de Masques Maison Faciles</h2>
+                <p>Créez vos propres masques visage avec des ingrédients de votre cuisine. Recettes simples et efficaces pour tous types de peau.</p>
+                <a href="#" class="read-more">
+                    Lire la suite <i class="fas fa-arrow-right"></i>
+                </a>
+                <div class="blog-tags">
+                    <span class="blog-tag">#diy</span>
+                    <span class="blog-tag">#masques-maison</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Article 5 -->
+        <article class="blog-card" data-category="conseils">
+            <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=400&h=300&fit=crop" 
+                 alt="Peaux sensibles" loading="lazy">
+            <div class="blog-card-content">
+                <div class="blog-card-meta">
+                    <span><i class="far fa-calendar"></i> 3 novembre 2025</span>
+                    <span><i class="far fa-clock"></i> 5 min</span>
+                </div>
+                <h2>Comment Prendre Soin des Peaux Sensibles Naturellement</h2>
+                <p>Votre peau est réactive ? Découvrez les bons gestes et les ingrédients apaisants pour calmer les irritations et rougeurs.</p>
+                <a href="#" class="read-more">
+                    Lire la suite <i class="fas fa-arrow-right"></i>
+                </a>
+                <div class="blog-tags">
+                    <span class="blog-tag">#peau-sensible</span>
+                    <span class="blog-tag">#apaisant</span>
+                </div>
+            </div>
+        </article>
+
+        <!-- Article 6 -->
+        <article class="blog-card" data-category="routine">
+            <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400&h=300&fit=crop" 
+                 alt="Routine matin" loading="lazy">
+            <div class="blog-card-content">
+                <div class="blog-card-meta">
+                    <span><i class="far fa-calendar"></i> 1 novembre 2025</span>
+                    <span><i class="far fa-clock"></i> 4 min</span>
+                </div>
+                <h2>Ma Routine Beauté du Matin en 5 Étapes</h2>
+                <p>Gagnez du temps le matin avec cette routine minimaliste mais ultra-efficace. Résultats visibles dès la première semaine !</p>
+                <a href="#" class="read-more">
+                    Lire la suite <i class="fas fa-arrow-right"></i>
+                </a>
+                <div class="blog-tags">
+                    <span class="blog-tag">#routine-matin</span>
+                    <span class="blog-tag">#minimaliste</span>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <h2>📧 Recevez nos Derniers Articles</h2>
+            <p>Inscrivez-vous à notre newsletter pour recevoir nos conseils beauté et nos nouveaux articles directement dans votre boîte mail.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Votre adresse email" required>
+                <button type="submit">S'inscrire</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Beauté Naturelle</h3>
+                    <p>Votre boutique de cosmétiques bio et naturels</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="../index.html">Accueil</a></li>
+                        <li><a href="../produits.html">Produits</a></li>
+                        <li><a href="index.html">Blog</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Catégories Blog</h4>
+                    <ul>
+                        <li><a href="?category=routine">Routines Beauté</a></li>
+                        <li><a href="?category=ingredients">Ingrédients Naturels</a></li>
+                        <li><a href="?category=diy">DIY & Recettes</a></li>
+                        <li><a href="?category=anti-age">Anti-Âge</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer-copyright">&copy; 2025 Beauté Naturelle. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const articles = document.querySelectorAll('.blog-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                const category = button.dataset.category;
+
+                // Filter articles
+                articles.forEach(article => {
+                    if (category === 'all' || article.dataset.category === category) {
+                        article.style.display = 'block';
+                    } else {
+                        article.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Newsletter form
+        document.querySelector('.newsletter-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Merci pour votre inscription ! Vous recevrez bientôt nos derniers articles.');
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>
