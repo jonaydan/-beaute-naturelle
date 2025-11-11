@@ -63,12 +63,26 @@ const products = [
 // ==================== SHOPPING CART ====================
 let cart = [];
 
+// Alternative: Version française avec syntaxe simplifiée
+let panier = JSON.parse(localStorage.getItem('panier')) || [];
+
+function ajouterAuPanier(produit) {
+    panier.push(produit);
+    localStorage.setItem('panier', JSON.stringify(panier));
+    showNotification('Produit ajouté au panier !');
+}
+
 // Load cart from localStorage
 function loadCart() {
     const savedCart = localStorage.getItem('fullBeautyCart');
     if (savedCart) {
         cart = JSON.parse(savedCart);
         updateCartUI();
+    }
+    // Charger aussi le panier français si existe
+    const savedPanier = localStorage.getItem('panier');
+    if (savedPanier) {
+        panier = JSON.parse(savedPanier);
     }
 }
 
