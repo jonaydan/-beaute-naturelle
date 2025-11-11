@@ -74,7 +74,7 @@ const allProducts = [
         fullDescription: "Un rouge à lèvres velours qui offre une couleur intense et une tenue exceptionnelle.",
         price: 19.99,
         category: "maquillage",
-        image: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600&h=600&fit=crop",
+        image: "https://images.unsplash.com/photo-1596704017254-9b121068f9d5?w=600&h=600&fit=crop",
         rating: 4.8,
         reviews: 178,
         badge: "Nouveau",
