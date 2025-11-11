@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide - Téléchargement d'Images Réelles</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #d4a574;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .alert {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1rem;
+            margin: 2rem 0;
+            border-radius: 5px;
+        }
+
+        .alert-success {
+            background: #d4edda;
+            border-left-color: #28a745;
+        }
+
+        .section {
+            margin: 2rem 0;
+            padding: 2rem;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #2c2c2c;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #d4a574;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .image-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .image-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .image-preview {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .image-info {
+            padding: 1rem;
+        }
+
+        .image-title {
+            font-weight: bold;
+            color: #2c2c2c;
+            margin-bottom: 0.5rem;
+        }
+
+        .image-url {
+            font-size: 0.85rem;
+            color: #666;
+            word-break: break-all;
+            background: #f0f0f0;
+            padding: 0.5rem;
+            border-radius: 5px;
+            margin: 0.5rem 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.5rem;
+            background: #d4a574;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 0.5rem;
+            transition: background 0.3s ease;
+            cursor: pointer;
+            border: none;
+            width: 100%;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background: #8b6f47;
+        }
+
+        .steps {
+            counter-reset: step;
+        }
+
+        .step {
+            position: relative;
+            padding-left: 3rem;
+            margin: 1.5rem 0;
+        }
+
+        .step:before {
+            counter-increment: step;
+            content: counter(step);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 2rem;
+            height: 2rem;
+            background: #d4a574;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        code {
+            background: #f4f4f4;
+            padding: 0.2rem 0.5rem;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #e83e8c;
+        }
+
+        .important {
+            background: #fff3cd;
+            padding: 1rem;
+            border-left: 4px solid #ffc107;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🖼️ Guide - Télécharger des Vraies Images</h1>
+        
+        <div class="alert">
+            <strong>⚠️ Important :</strong> Pour des raisons légales, je ne peux pas télécharger automatiquement des images depuis Google Images. 
+            Voici le guide pour le faire manuellement en quelques minutes.
+        </div>
+
+        <div class="section">
+            <h2>📋 Méthode Rapide (5 minutes)</h2>
+            <div class="steps">
+                <div class="step">
+                    <strong>Recherche d'images</strong><br>
+                    Allez sur ces sites d'images gratuites et libres de droits :
+                    <ul style="margin-top: 0.5rem;">
+                        <li><a href="https://unsplash.com/s/photos/skincare-product" target="_blank">Unsplash - Skincare</a></li>
+                        <li><a href="https://www.pexels.com/search/cosmetics/" target="_blank">Pexels - Cosmetics</a></li>
+                        <li><a href="https://pixabay.com/images/search/beauty%20products/" target="_blank">Pixabay - Beauty Products</a></li>
+                    </ul>
+                </div>
+
+                <div class="step">
+                    <strong>Téléchargement</strong><br>
+                    Pour chaque image, cliquez sur "Download" ou "Free Download"<br>
+                    <span style="color: #666;">Choisissez la taille "Medium" ou "Large" (environ 1280x1280px)</span>
+                </div>
+
+                <div class="step">
+                    <strong>Renommage</strong><br>
+                    Renommez vos images téléchargées en :
+                    <code>product1.jpg</code>, <code>product2.jpg</code>, <code>product3.jpg</code>, etc.
+                </div>
+
+                <div class="step">
+                    <strong>Placement</strong><br>
+                    Copiez les fichiers dans le dossier :<br>
+                    <code>C:\Users\barna\Desktop\full-beauty\images\products\</code>
+                </div>
+
+                <div class="step">
+                    <strong>Mise à jour du code</strong><br>
+                    Les fichiers .jpg remplaceront automatiquement les .svg dans le code !
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🎯 Images Recommandées par Produit</h2>
+            
+            <div class="image-grid">
+                <div class="image-card">
+                    <img class="image-preview" src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400" alt="Sérum">
+                    <div class="image-info">
+                        <div class="image-title">Product 1 - Sérum Anti-Âge</div>
+                        <p style="font-size: 0.9rem; color: #666;">Recherche : "facial serum bottle"</p>
+                        <a href="https://unsplash.com/s/photos/facial-serum" target="_blank" class="btn">Trouver sur Unsplash</a>
+                    </div>
+                </div>
+
+                <div class="image-card">
+                    <img class="image-preview" src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400" alt="Fond de teint">
+                    <div class="image-info">
+                        <div class="image-title">Product 2 - Fond de Teint</div>
+                        <p style="font-size: 0.9rem; color: #666;">Recherche : "foundation makeup"</p>
+                        <a href="https://unsplash.com/s/photos/foundation-makeup" target="_blank" class="btn">Trouver sur Unsplash</a>
+                    </div>
+                </div>
+
+                <div class="image-card">
+                    <img class="image-preview" src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=400" alt="Parfum">
+                    <div class="image-info">
+                        <div class="image-title">Product 3 - Parfum</div>
+                        <p style="font-size: 0.9rem; color: #666;">Recherche : "perfume bottle"</p>
+                        <a href="https://unsplash.com/s/photos/perfume-bottle" target="_blank" class="btn">Trouver sur Unsplash</a>
+                    </div>
+                </div>
+
+                <div class="image-card">
+                    <img class="image-preview" src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400" alt="Crème">
+                    <div class="image-info">
+                        <div class="image-title">Product 4 - Crème Corps</div>
+                        <p style="font-size: 0.9rem; color: #666;">Recherche : "body cream jar"</p>
+                        <a href="https://unsplash.com/s/photos/body-cream" target="_blank" class="btn">Trouver sur Unsplash</a>
+                    </div>
+                </div>
+
+                <div class="image-card">
+                    <img class="image-preview" src="https://images.unsplash.com/photo-1570554886111-e80fcca6a029?w=400" alt="Masque">
+                    <div class="image-info">
+                        <div class="image-title">Product 5 - Masque</div>
+                        <p style="font-size: 0.9rem; color: #666;">Recherche : "face mask product"</p>
+                        <a href="https://unsplash.com/s/photos/face-mask-beauty" target="_blank" class="btn">Trouver sur Unsplash</a>
+                    </div>
+                </div>
+
+                <div class="image-card">
+                    <img class="image-preview" src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400" alt="Rouge à lèvres">
+                    <div class="image-info">
+                        <div class="image-title">Product 6 - Rouge à Lèvres</div>
+                        <p style="font-size: 0.9rem; color: #666;">Recherche : "lipstick"</p>
+                        <a href="https://unsplash.com/s/photos/lipstick" target="_blank" class="btn">Trouver sur Unsplash</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>⚡ Script Automatique (Windows PowerShell)</h2>
+            <div class="important">
+                <strong>💡 Option Rapide :</strong> Copiez ce script dans PowerShell pour télécharger des exemples d'images :
+            </div>
+            <pre style="background: #2d2d2d; color: #fff; padding: 1rem; border-radius: 5px; overflow-x: auto; font-size: 0.9rem;">
+# Naviguez vers le dossier images
+cd "C:\Users\barna\Desktop\full-beauty\images\products"
+
+# Téléchargez des images d'exemple depuis Unsplash
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600" -OutFile "product1.jpg"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600" -OutFile "product2.jpg"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1541643600914-78b084683601?w=600" -OutFile "product3.jpg"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600" -OutFile "product4.jpg"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1570554886111-e80fcca6a029?w=600" -OutFile "product5.jpg"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600" -OutFile "product6.jpg"
+
+Write-Host "✅ Toutes les images ont été téléchargées !" -ForegroundColor Green
+            </pre>
+            <button class="btn" onclick="copyScript()" style="margin-top: 1rem; width: auto;">
+                📋 Copier le script
+            </button>
+        </div>
+
+        <div class="section">
+            <h2>🔧 Après le téléchargement</h2>
+            <div class="steps">
+                <div class="step">
+                    <strong>Vérifier les images</strong><br>
+                    Ouvrez le dossier <code>images/products/</code> et vérifiez que vous avez bien 6 fichiers .jpg
+                </div>
+
+                <div class="step">
+                    <strong>Mettre à jour le code</strong><br>
+                    Exécutez ce script PowerShell pour remplacer .svg par .jpg dans les fichiers :
+                    <pre style="background: #f4f4f4; padding: 0.5rem; margin-top: 0.5rem; border-radius: 3px; font-size: 0.85rem;">
+cd "C:\Users\barna\Desktop\full-beauty"
+# Le script de mise à jour sera dans la prochaine étape
+                    </pre>
+                </div>
+
+                <div class="step">
+                    <strong>Tester</strong><br>
+                    Ouvrez <code>index.html</code> dans votre navigateur pour voir les nouvelles images !
+                </div>
+            </div>
+        </div>
+
+        <div class="alert-success">
+            <strong>✅ Une fois terminé :</strong> Vos vraies images de produits cosmétiques seront visibles sur tout le site !
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="index.html" class="btn" style="width: auto; display: inline-block;">
+                ← Retour à l'accueil
+            </a>
+        </div>
+    </div>
+
+    <script>
+        function copyScript() {
+            const script = `cd "C:\\Users\\barna\\Desktop\\full-beauty\\images\\products"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600" -OutFile "product1.jpg"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600" -OutFile "product2.jpg"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1541643600914-78b084683601?w=600" -OutFile "product3.jpg"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600" -OutFile "product4.jpg"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1570554886111-e80fcca6a029?w=600" -OutFile "product5.jpg"
+Invoke-WebRequest -Uri "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600" -OutFile "product6.jpg"
+Write-Host "✅ Toutes les images ont été téléchargées !" -ForegroundColor Green`;
+            
+            navigator.clipboard.writeText(script).then(() => {
+                alert('✅ Script copié ! Collez-le dans PowerShell et appuyez sur Entrée.');
+            });
+        }
+    </script>
+</body>
+</html>

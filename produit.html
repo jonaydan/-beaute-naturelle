@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détail Produit - Full Beauty</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/produits.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="ressources/favicon.ico">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1><i class="fas fa-spa"></i> Full Beauty</h1>
+                    </a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="produits.html">Produits</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <button class="search-btn" aria-label="Rechercher">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="cart-btn" aria-label="Panier">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-section">
+        <div class="container">
+            <p class="breadcrumb">
+                <a href="index.html">Accueil</a> / 
+                <a href="produits.html">Produits</a> / 
+                <span id="product-breadcrumb">Produit</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- Product Detail -->
+    <main class="product-detail">
+        <div class="container">
+            <div class="product-layout">
+                <!-- Product Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img id="main-product-image" src="images/products/product1.svg" alt="Produit" onerror="this.src='https://via.placeholder.com/600x600?text=Full+Beauty'">
+                        <button class="wishlist-btn-large" aria-label="Ajouter aux favoris">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="product-badge" id="product-badge"></div>
+                    </div>
+                    <div class="thumbnail-gallery">
+                        <img src="images/products/product1.svg" alt="Vue 1" class="thumbnail active" onerror="this.src='https://via.placeholder.com/100x100?text=1'">
+                        <img src="images/products/product1.svg" alt="Vue 2" class="thumbnail" onerror="this.src='https://via.placeholder.com/100x100?text=2'">
+                        <img src="images/products/product1.svg" alt="Vue 3" class="thumbnail" onerror="this.src='https://via.placeholder.com/100x100?text=3'">
+                        <img src="images/products/product1.svg" alt="Vue 4" class="thumbnail" onerror="this.src='https://via.placeholder.com/100x100?text=4'">
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info-detail">
+                    <h1 id="product-name">Sérum Anti-Âge Luxe</h1>
+                    
+                    <div class="product-rating-detail">
+                        <div class="stars" id="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-text">(4.5/5)</span>
+                        <span class="reviews-count">156 avis</span>
+                    </div>
+
+                    <div class="product-price-section">
+                        <span class="current-price" id="product-price">49.99€</span>
+                        <span class="old-price" id="product-old-price"></span>
+                        <span class="discount-badge" id="discount-badge"></span>
+                    </div>
+
+                    <div class="product-stock">
+                        <i class="fas fa-check-circle"></i>
+                        <span>En stock - Livraison sous 2-3 jours</span>
+                    </div>
+
+                    <p class="product-description-short" id="product-description">
+                        Formule concentrée pour une peau éclatante et rajeunie. 
+                        Ce sérum anti-âge combine des ingrédients naturels puissants pour réduire 
+                        l'apparence des rides et ridules.
+                    </p>
+
+                    <!-- Product Options -->
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Taille:</label>
+                            <div class="size-options">
+                                <button class="size-btn">30ml</button>
+                                <button class="size-btn active">50ml</button>
+                                <button class="size-btn">100ml</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quantity & Add to Cart -->
+                    <div class="product-actions">
+                        <div class="quantity-selector">
+                            <button class="qty-btn" id="decrease-qty">-</button>
+                            <input type="number" id="quantity" value="1" min="1" max="10">
+                            <button class="qty-btn" id="increase-qty">+</button>
+                        </div>
+                        <button class="add-to-cart-btn-large" id="add-to-cart-detail">
+                            <i class="fas fa-shopping-cart"></i>
+                            Ajouter au panier
+                        </button>
+                    </div>
+
+                    <!-- Product Features -->
+                    <div class="product-features">
+                        <div class="feature">
+                            <i class="fas fa-shipping-fast"></i>
+                            <div>
+                                <strong>Livraison gratuite</strong>
+                                <p>Pour toute commande de plus de 50€</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-undo"></i>
+                            <div>
+                                <strong>Retours gratuits</strong>
+                                <p>Sous 30 jours</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <div>
+                                <strong>100% Naturel</strong>
+                                <p>Ingrédients biologiques</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <strong>Paiement sécurisé</strong>
+                                <p>Transactions protégées</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Share -->
+                    <div class="product-share">
+                        <span>Partager:</span>
+                        <a href="#" class="share-btn"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="share-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="share-btn"><i class="fab fa-pinterest"></i></a>
+                        <a href="#" class="share-btn"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Tabs -->
+            <div class="product-tabs">
+                <div class="tabs-navigation">
+                    <button class="tab-btn active" data-tab="description">Description</button>
+                    <button class="tab-btn" data-tab="ingredients">Ingrédients</button>
+                    <button class="tab-btn" data-tab="usage">Utilisation</button>
+                    <button class="tab-btn" data-tab="reviews">Avis (156)</button>
+                </div>
+
+                <div class="tabs-content">
+                    <div class="tab-panel active" id="description">
+                        <h3>Description complète</h3>
+                        <p>
+                            Notre Sérum Anti-Âge Luxe est formulé avec des ingrédients naturels de haute qualité 
+                            pour offrir des résultats visibles. Ce traitement intensif cible les signes du vieillissement 
+                            et aide à restaurer l'éclat naturel de votre peau.
+                        </p>
+                        <p>
+                            Enrichi en vitamines C et E, acide hyaluronique et extraits botaniques, ce sérum pénètre 
+                            profondément pour hydrater, raffermir et illuminer votre teint. Sa texture légère et 
+                            non grasse est rapidement absorbée pour des résultats optimaux.
+                        </p>
+                        <ul>
+                            <li>Réduit visiblement les rides et ridules</li>
+                            <li>Améliore l'élasticité de la peau</li>
+                            <li>Hydrate en profondeur</li>
+                            <li>Illumine le teint</li>
+                            <li>Convient à tous types de peau</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-panel" id="ingredients">
+                        <h3>Liste des ingrédients</h3>
+                        <p>
+                            <strong>Ingrédients principaux:</strong>
+                        </p>
+                        <ul>
+                            <li><strong>Acide Hyaluronique:</strong> Hydratation intense et repulpage</li>
+                            <li><strong>Vitamine C:</strong> Antioxydant puissant, illumine le teint</li>
+                            <li><strong>Vitamine E:</strong> Protection et nutrition</li>
+                            <li><strong>Rétinol:</strong> Stimule le renouvellement cellulaire</li>
+                            <li><strong>Peptides:</strong> Raffermissent et lissent</li>
+                            <li><strong>Extraits botaniques:</strong> Apaisent et régénèrent</li>
+                        </ul>
+                        <p class="ingredient-note">
+                            <i class="fas fa-info-circle"></i>
+                            Sans parabènes, sans sulfates, non testé sur les animaux.
+                        </p>
+                    </div>
+
+                    <div class="tab-panel" id="usage">
+                        <h3>Mode d'emploi</h3>
+                        <ol>
+                            <li>Nettoyez et séchez votre visage</li>
+                            <li>Appliquez 2-3 gouttes sur le bout des doigts</li>
+                            <li>Massez délicatement sur le visage et le cou en mouvements circulaires</li>
+                            <li>Laissez absorber pendant quelques minutes</li>
+                            <li>Appliquez votre crème hydratante habituelle</li>
+                        </ol>
+                        <p>
+                            <strong>Fréquence d'utilisation:</strong> Matin et soir pour des résultats optimaux.
+                        </p>
+                        <p>
+                            <strong>Conseils:</strong> Pour de meilleurs résultats, utilisez régulièrement 
+                            et associez à une protection solaire en journée.
+                        </p>
+                    </div>
+
+                    <div class="tab-panel" id="reviews">
+                        <h3>Avis clients</h3>
+                        <div class="reviews-summary">
+                            <div class="rating-overview">
+                                <div class="overall-rating">4.5</div>
+                                <div class="stars-large">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <p>Basé sur 156 avis</p>
+                            </div>
+                            <div class="rating-bars">
+                                <div class="rating-bar-item">
+                                    <span>5 <i class="fas fa-star"></i></span>
+                                    <div class="bar"><div class="fill" style="width: 70%"></div></div>
+                                    <span>70%</span>
+                                </div>
+                                <div class="rating-bar-item">
+                                    <span>4 <i class="fas fa-star"></i></span>
+                                    <div class="bar"><div class="fill" style="width: 20%"></div></div>
+                                    <span>20%</span>
+                                </div>
+                                <div class="rating-bar-item">
+                                    <span>3 <i class="fas fa-star"></i></span>
+                                    <div class="bar"><div class="fill" style="width: 7%"></div></div>
+                                    <span>7%</span>
+                                </div>
+                                <div class="rating-bar-item">
+                                    <span>2 <i class="fas fa-star"></i></span>
+                                    <div class="bar"><div class="fill" style="width: 2%"></div></div>
+                                    <span>2%</span>
+                                </div>
+                                <div class="rating-bar-item">
+                                    <span>1 <i class="fas fa-star"></i></span>
+                                    <div class="bar"><div class="fill" style="width: 1%"></div></div>
+                                    <span>1%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="reviews-list">
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <div class="reviewer-info">
+                                        <strong>Sophie M.</strong>
+                                        <div class="review-stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <span class="review-date">Il y a 2 jours</span>
+                                </div>
+                                <p class="review-text">
+                                    Excellent produit ! J'ai vu des résultats après seulement une semaine d'utilisation. 
+                                    Ma peau est plus lisse et plus lumineuse. Je recommande vivement !
+                                </p>
+                            </div>
+
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <div class="reviewer-info">
+                                        <strong>Marie L.</strong>
+                                        <div class="review-stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="far fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <span class="review-date">Il y a 5 jours</span>
+                                </div>
+                                <p class="review-text">
+                                    Très bon sérum, texture agréable et absorption rapide. Le seul bémol est le prix, 
+                                    mais la qualité est au rendez-vous.
+                                </p>
+                            </div>
+
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <div class="reviewer-info">
+                                        <strong>Claire D.</strong>
+                                        <div class="review-stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <span class="review-date">Il y a 1 semaine</span>
+                                </div>
+                                <p class="review-text">
+                                    Produit fantastique ! Ma peau n'a jamais été aussi belle. Les rides autour 
+                                    de mes yeux sont moins visibles et mon teint est uniforme.
+                                </p>
+                            </div>
+                        </div>
+
+                        <button class="load-more-reviews">Voir plus d'avis</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Products -->
+            <section class="related-products">
+                <h2>Produits similaires</h2>
+                <div class="products-grid" id="related-products">
+                    <!-- Produits générés par JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-spa"></i> Full Beauty</h3>
+                    <p>Votre destination pour des produits de beauté premium et authentiques.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Aide</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Retours</a></li>
+                        <li><a href="#">Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +33 1 23 45 67 89</li>
+                        <li><i class="fas fa-envelope"></i> contact@fullbeauty.fr</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Paris, France</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Full Beauty. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Votre Panier</h2>
+                <button class="close-cart" aria-label="Fermer">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <p class="empty-cart">Votre panier est vide</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total">0.00€</span>
+                </div>
+                <button class="checkout-btn">Commander</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/produits.js"></script>
+</body>
+</html>

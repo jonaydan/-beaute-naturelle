@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="grad5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#98FB98;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#grad5)"/>
+  <circle cx="440" cy="160" r="80" fill="rgba(212,165,116,0.1)"/>
+  <circle cx="160" cy="440" r="100" fill="rgba(212,165,116,0.1)"/>
+  <circle cx="510" cy="490" r="65" fill="rgba(212,165,116,0.1)"/>
+  <text x="300" y="250" font-family="Arial" font-size="120" text-anchor="middle" fill="rgba(255,255,255,0.9)">🌿</text>
+  <text x="300" y="380" font-family="Arial" font-size="38" font-weight="bold" text-anchor="middle" fill="#2c2c2c">Masque Purifiant</text>
+  <text x="300" y="430" font-family="Arial" font-size="28" text-anchor="middle" fill="#8b6f47">Soins Visage</text>
+  <text x="300" y="550" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" fill="#d4a574">FULL BEAUTY</text>
+</svg>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Placeholder Generator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        canvas {
+            margin: 10px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+        }
+        .info {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+        }
+        .product-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h3 {
+            margin: 10px 0;
+            color: #d4a574;
+        }
+        button {
+            background: #d4a574;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background: #8b6f47;
+        }
+    </style>
+</head>
+<body>
+    <div class="info">
+        <h1>🎨 Générateur d'Images pour Full Beauty</h1>
+        <p>Cliquez sur "Télécharger" sous chaque image pour les sauvegarder dans le dossier images/products/</p>
+    </div>
+    
+    <div class="grid" id="products-grid"></div>
+
+    <script>
+        const products = [
+            { id: 1, name: 'Sérum Anti-Âge', category: 'Soins Visage', color: '#FFE4E1', icon: '💧' },
+            { id: 2, name: 'Fond de Teint Mat', category: 'Maquillage', color: '#F5DEB3', icon: '💄' },
+            { id: 3, name: 'Parfum Élégance', category: 'Parfums', color: '#E6E6FA', icon: '🌸' },
+            { id: 4, name: 'Crème Corps', category: 'Soins Corps', color: '#F0E68C', icon: '✨' },
+            { id: 5, name: 'Masque Purifiant', category: 'Soins Visage', color: '#98FB98', icon: '🌿' },
+            { id: 6, name: 'Rouge à Lèvres', category: 'Maquillage', color: '#FFB6C1', icon: '💋' },
+            { id: 7, name: 'Crème de Nuit', category: 'Soins Visage', color: '#DDA0DD', icon: '🌙' },
+            { id: 8, name: 'Palette Yeux', category: 'Maquillage', color: '#D8BFD8', icon: '🎨' },
+            { id: 9, name: 'Eau de Toilette', category: 'Parfums', color: '#B0E0E6', icon: '🌺' },
+            { id: 10, name: 'Gommage Corps', category: 'Soins Corps', color: '#FFDAB9', icon: '🧖' }
+        ];
+
+        const grid = document.getElementById('products-grid');
+
+        products.forEach(product => {
+            const card = document.createElement('div');
+            card.className = 'product-card';
+
+            const canvas = document.createElement('canvas');
+            canvas.width = 600;
+            canvas.height = 600;
+            const ctx = canvas.getContext('2d');
+
+            // Gradient background
+            const gradient = ctx.createLinearGradient(0, 0, 600, 600);
+            gradient.addColorStop(0, product.color);
+            gradient.addColorStop(1, '#ffffff');
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, 600, 600);
+
+            // Add pattern
+            ctx.strokeStyle = 'rgba(212, 165, 116, 0.1)';
+            ctx.lineWidth = 2;
+            for (let i = 0; i < 20; i++) {
+                ctx.beginPath();
+                ctx.arc(Math.random() * 600, Math.random() * 600, Math.random() * 100 + 50, 0, Math.PI * 2);
+                ctx.stroke();
+            }
+
+            // Icon
+            ctx.font = '150px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
+            ctx.fillText(product.icon, 300, 250);
+
+            // Product name
+            ctx.font = 'bold 40px Arial';
+            ctx.fillStyle = '#2c2c2c';
+            ctx.fillText(product.name, 300, 400);
+
+            // Category
+            ctx.font = '30px Arial';
+            ctx.fillStyle = '#8b6f47';
+            ctx.fillText(product.category, 300, 450);
+
+            // Logo
+            ctx.font = 'bold 25px Arial';
+            ctx.fillStyle = '#d4a574';
+            ctx.fillText('FULL BEAUTY', 300, 550);
+
+            card.innerHTML = `
+                <h3>${product.name}</h3>
+                <p style="color: #666;">${product.category}</p>
+                ${canvas.outerHTML}
+                <button onclick="downloadImage(${product.id}, '${product.name}')">
+                    📥 Télécharger product${product.id}.jpg
+                </button>
+            `;
+
+            grid.appendChild(card);
+        });
+
+        function downloadImage(id, name) {
+            const canvas = document.querySelectorAll('canvas')[id - 1];
+            const link = document.createElement('a');
+            link.download = `product${id}.jpg`;
+            link.href = canvas.toDataURL('image/jpeg', 0.9);
+            link.click();
+            alert(`✅ Image téléchargée ! Sauvegardez-la dans : images/products/product${id}.jpg`);
+        }
+    </script>
+</body>
+</html>
