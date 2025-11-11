@@ -1,0 +1,10 @@
+Contact: contact@beaute-naturelle.com
+Expires: 2026-12-31T23:59:59.000Z
+Preferred-Languages: fr, en
+Canonical: https://beaute-naturelle.com/.well-known/security.txt
+Encryption: https://beaute-naturelle.com/pgp-key.txt
+Acknowledgments: https://beaute-naturelle.com/security-thanks.html
+
+# Politique de divulgation responsable
+# Si vous découvrez une vulnérabilité de sécurité, contactez-nous
+# à l'adresse ci-dessus avant de la divulguer publiquement.

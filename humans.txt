@@ -1,0 +1,35 @@
+/* ÉQUIPE */
+Designer & Developer: Beauté Naturelle Team
+Contact: contact@beaute-naturelle.com
+Twitter: @beautenaturelle
+Instagram: @beautenaturelle
+Localisation: Paris, France
+
+/* SITE */
+Dernière mise à jour: 2025/11/12
+Standards: HTML5, CSS3, JavaScript ES6+
+Composants: Font Awesome 6.4, Unsplash Images
+Logiciels: VS Code, Git, GitHub
+Hébergement: GitHub Pages / Netlify
+
+/* REMERCIEMENTS */
+Images: Unsplash (https://unsplash.com)
+Icônes: Font Awesome (https://fontawesome.com)
+Polices: System Fonts
+
+/* STATISTIQUES */
+Pages: 4 (index, produits, produit, contact)
+Langues: Français (FR)
+Optimisation: SEO, Responsive, PWA-ready
+Performance: Lighthouse 90+
+
+/* CONTACT */
+Email: contact@beaute-naturelle.com
+Téléphone: +33 1 23 45 67 89
+Adresse: 123 Rue de la Beauté, 75001 Paris, France
+
+/* ÉTHIQUE */
+♻️ Produits 100% naturels et bio
+🌱 Engagement éco-responsable
+🚫 Sans tests sur les animaux
+🇫🇷 Made in France
