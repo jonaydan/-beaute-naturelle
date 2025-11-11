@@ -67,23 +67,9 @@ const allProducts = [
         reviews: 97,
         inStock: true
     },
-    {
-        id: 6,
-        name: "Rouge à Lèvres Velours",
-        description: "Tenue longue durée",
-        fullDescription: "Un rouge à lèvres velours qui offre une couleur intense et une tenue exceptionnelle.",
-        price: 19.99,
-        category: "maquillage",
-        image: "https://images.unsplash.com/photo-1596704017254-9b121068f9d5?w=600&h=600&fit=crop",
-        rating: 4.8,
-        reviews: 178,
-        badge: "Nouveau",
-        inStock: true,
-        isNew: true
-    },
     // Produits supplémentaires pour remplir la page
     {
-        id: 7,
+        id: 6,
         name: "Crème de Nuit Régénérante",
         description: "Réparation intensive nocturne",
         fullDescription: "Une crème riche qui régénère votre peau pendant la nuit.",
@@ -95,7 +81,7 @@ const allProducts = [
         inStock: true
     },
     {
-        id: 8,
+        id: 7,
         name: "Palette Yeux Nude",
         description: "12 teintes neutres",
         fullDescription: "Une palette complète de fards à paupières aux teintes naturelles.",
@@ -107,7 +93,7 @@ const allProducts = [
         inStock: true
     },
     {
-        id: 9,
+        id: 8,
         name: "Eau de Toilette Florale",
         description: "Fraîcheur printanière",
         fullDescription: "Une eau de toilette légère aux notes florales printanières.",
@@ -119,7 +105,7 @@ const allProducts = [
         inStock: true
     },
     {
-        id: 10,
+        id: 9,
         name: "Gommage Corps Exfoliant",
         description: "Peau douce et lisse",
         fullDescription: "Un gommage doux qui élimine les cellules mortes et révèle une peau éclatante.",
