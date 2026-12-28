@@ -15,7 +15,7 @@
       "src": "/ressources/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
       "src": "/images/icon-192.png",
